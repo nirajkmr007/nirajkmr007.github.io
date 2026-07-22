@@ -116,7 +116,7 @@ const PINNED = [
   { name: "pyproject-template",    lang: "Python",  desc: "Production-style scaffold for new Python projects", url: "https://github.com/nirajkmr007/pyproject-template" },
   { name: "ML",                    lang: "Jupyter", desc: "ML algorithms & classic problems from scratch",     url: "https://github.com/nirajkmr007/ML" },
   { name: "AiBuddy",               lang: "C#",      desc: "An AI assistant built in C#",                       url: "https://github.com/nirajkmr007/AiBuddy" },
-  { name: "Python",                lang: "Python",  desc: "Python practice & code snippets",                   url: "https://github.com/nirajkmr007/Python" },
+  { name: "bits-marks-tracker",    lang: "Web",     desc: "Unofficial BITS marks-tracking web app",            url: "https://github.com/nirajkmr007/bits-marks-tracker" },
   { name: "nirajkmr007.github.io", lang: "Web",     desc: "This portfolio — built & hosted on GitHub Pages",   url: "https://github.com/nirajkmr007/nirajkmr007.github.io" },
 ];
 
