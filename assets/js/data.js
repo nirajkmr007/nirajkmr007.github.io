@@ -106,7 +106,7 @@ const SKILLS = [
   { group: "Storage & Warehouse",   items: ["Snowflake", "Data Lake", "SQL", "PostgreSQL"] },
   { group: "Languages",             items: ["Python", "SQL", "Lua"] },
   { group: "Engineering & Practices", items: ["Microservices", "Event-Driven Design", "REST APIs", "CI/CD", "TDD", "Clean Code", "Git", "Agile/Scrum"] },
-  { group: "Certifications & Education", items: ["SnowPro Associate", "MongoDB Associate", "B.Tech, CSE (2013)"] },
+  { group: "Certifications & Education", items: ["SnowPro Associate", "Azure AI Fundamentals", "MongoDB Associate", "B.Tech, CSE (2013)"] },
 ];
 
 /* ---- 4b. PINNED GITHUB REPOS (the 3D crown in the hero) ------------
@@ -129,6 +129,12 @@ const CERTS = [
     track: "Platform Certification",
     issuer: "Snowflake",
     url: "https://achieve.snowflake.com/1640b93c-6f37-4a28-aefb-371406259ff0"
+  },
+  {
+    name: "Azure AI Fundamentals",
+    track: "AI-900",
+    issuer: "Microsoft",
+    url: "https://learn.microsoft.com/en-us/users/nirajkumar-3564/credentials/b8e09cfe2a73ebcb"
   },
   {
     name: "MongoDB Associate",          /* TODO: confirm exact certification title */
