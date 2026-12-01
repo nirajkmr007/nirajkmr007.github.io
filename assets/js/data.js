@@ -93,8 +93,8 @@ const PROJECTS = [
 
 /* ---- 3. STATS (honest — straight from the résumé) ----------------- */
 const STATS = [
-  { num: "10+",     lbl: "years in data engineering" },
-  { num: "8 yrs",   lbl: "PySpark · Databricks" },
+  { num: "12+",     lbl: "years in data engineering" },
+  { num: "9 yrs",   lbl: "PySpark · Databricks" },
   { num: "SnowPro", lbl: "certified associate" },
 ];
 
