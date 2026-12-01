@@ -42,9 +42,9 @@ const LAYERS = [
   },
   {
     tier: "Platinum", layer: "Productized",
-    when: "Jan 2024 – Present",
+    when: "Jan 2024 – Present · Promoted Nov 2026",
     company: "Vestas",
-    role: "Senior Data Engineer",
+    role: "Specialist Data Engineer",
     desc: "Building real-time and batch data platforms for wind-turbine condition monitoring on Azure Databricks — ingesting terabytes of turbine telemetry into clean, analytics-ready datasets in Snowflake for reliability engineers and data scientists.",
     stack: ["PySpark", "Spark Streaming", "Databricks", "Azure DevOps", "Data Factory", "Snowflake"],
     output: { title: "Condition Monitoring Data Product", meta: "Azure Databricks → Snowflake", link: "condition-monitoring" }
